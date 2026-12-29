@@ -237,3 +237,13 @@ footer {
     margin-top: 0.5rem;
   }
 }
+/* Profile Photo */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+}
